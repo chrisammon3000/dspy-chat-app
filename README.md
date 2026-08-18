@@ -1,3 +1,5 @@
+
+
 # dspy-chat-app
 Basic chat app with memory using DSPy and Streamlit UI.
 
@@ -56,6 +58,8 @@ To run the command line interface, use the following command.
 ```bash
 python3 run.py
 ```
+
+The command line interface supports `:exit`, `:history`, and `:inspect`.
 
 ## References
 - [Streamlit](https://streamlit.io/)
